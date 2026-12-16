@@ -1,0 +1,28 @@
+{
+  "name": "redteamclub",
+  "version": "1.0.0",
+  "description": "<p align=\"center\">\r   <img src=\"https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F81B1B&center=true&vCenter=true&width=600&lines=RedTeamClub;Offensive+Security+Researcher;Exploitation+%26+Red+Teaming;Expect+Us...\" alt=\"Typing SVG\" />\r </p>",
+  "main": "index.js",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RedTeamClub/RedTeamClub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/RedTeamClub/RedTeamClub/issues"
+  },
+  "homepage": "https://github.com/RedTeamClub/RedTeamClub#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "username": "RedTeamClub",
+  "displayName": "Jeet Chaudhary",
+  "name": "JEET",
+  "role": "Security Researcher & Software Engineer",
+  "tagline": "Building security tools, automation & resilient systems.",
+  "location": "Delhi, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "x": 0.30,
+    "y": 0.24,
+    "size": 0.38
+  },
+  "about": [
+    {
+      "message": "Building RAVAN - automated recon & security tooling",
+      "date": "today",
+      "head": true
+    },
+    {
+      "message": "Researching Rust systems programming & binary analysis",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped JPGtoMalware & Testsigma security automation",
+      "date": "last month"
+    },
+    {
+      "message": "Started offensive security & software engineering journey",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    { "name": "Kali Linux", "slug": "kalilinux" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Rust", "slug": "rust" },
+    { "name": "Go", "slug": "go" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Bash", "slug": "gnubash" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "AWS", "slug": "amazonaws" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Burp Suite", "slug": "burpsuite" },
+    { "name": "Metasploit", "slug": "metasploit" },
+    { "name": "Nmap", "slug": "nmap" },
+    { "name": "Wireshark", "slug": "wireshark" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "C#", "slug": "csharp" }
+  ],
+  "projects": [
+    {
+      "name": "JPGtoMalware",
+      "url": "https://github.com/RedTeamClub/JPGtoMalware",
+      "description": "Embeds executable payloads inside valid JPG images without visual distortion.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Payload", "Security", "Research"]
+    },
+    {
+      "name": "Ravan",
+      "url": "https://github.com/RedTeamClub/Ravan",
+      "description": "Automated security reconnaissance and offensive tool installer suite.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "tags": ["Recon", "Automation", "Pentest"]
+    },
+    {
+      "name": "Testsigma",
+      "url": "https://github.com/RedTeamClub/Testsigma",
+      "description": "Specialized Testsigma fork optimized for automated security testing.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "tags": ["AppSec", "DAST", "Automation"]
+    },
+    {
+      "name": "WebGuard",
+      "url": "https://github.com/RedTeamClub/WebGuard",
+      "description": "Portable web protection wrapper for hardening exposed web endpoints.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "tags": ["WebSec", "Hardening", "Defense"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "slug": "instagram", "url": "https://instagram.com/mrjeetchaudhary", "handle": "@mrjeetchaudhary" },
+    { "name": "GitHub", "slug": "github", "url": "https://github.com/RedTeamClub", "handle": "Jeet Chaudhary" },
+    { "name": "LinkedIn", "slug": "linkedin", "url": "https://www.linkedin.com/in/jeet-chaudhary-136a61252/", "handle": "Jeet Chaudhary" },
+    { "name": "Email", "slug": "gmail", "url": "mailto:jeetchaudhary9758@gmail.com", "handle": "jeetchaudhary9758" }
+  ]
+}

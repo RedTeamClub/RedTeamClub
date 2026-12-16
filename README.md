@@ -1,48 +1,126 @@
-# RedTeamClub | Offensive Security Researcher 🛡️🔥
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F81B1B&center=true&vCenter=true&width=600&lines=RedTeamClub;Offensive+Security+Researcher;Exploitation+%26+Red+Teaming;Expect+Us..." alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
+  <img src="profile/cards/header-dark.svg" alt="Jeet Chaudhary - Security Researcher &amp; Software Engineer" width="100%" />
+</picture>
 </p>
 
-### 👤 About Me
-A dedicated **Red Teamer**, **Bug Hunter**, and **Security Researcher** passionate about modern exploit development, network reconnaissance, and adversarial simulation. I specialize in building custom tools for automation and penetration testing.
-
-- 🔭 Currently working on: **RAVAN - The Recon Suite**
-- 🌱 Learning: **Advanced EDR Bypassing & Malware Development in Rust**
-- 🛡️ Focus: **Web Security, Post-Exploitation, Network Pentesting**
-
-### 🛠️ Tech Stack & Skills
-<div align="left">
-  <img src="https://img.shields.io/badge/OS-Kali_Linux-D21F3C?style=for-the-badge&logo=kali-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/OS-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-</div>
-<br/>
-<div align="left">
-  <img src="https://img.shields.io/badge/Lang-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lang-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lang-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lang-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</div>
-<br/>
-<div align="left">
-  <img src="https://img.shields.io/badge/Tool-Metasploit-EE5C2C?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tool-Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tool-Nmap-1F1F1F?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tool-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</div>
-
-### 📊 GitHub Stats
 <p align="center">
-  <a href="https://github.com/RedTeamClub">
-    <img src="https://github-readme-stats.vercel.app/api?username=RedTeamClub&show_icons=true&theme=blood_red&hide_border=true&bg_color=000000" alt="GitHub Stats" width="48%" />
-  </a>
-  <a href="https://github.com/RedTeamClub">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedTeamClub&layout=compact&theme=blood_red&hide_border=true&bg_color=000000" alt="Top Languages" width="48%" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" />
+  <img src="profile/cards/about-dark.svg" alt="About Jeet Chaudhary git log" width="100%" />
+</picture>
 </p>
 
----
 <p align="center">
-  <i>"We do not forgive. We do not forget. Expect us."</i>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+  <img src="profile/cards/stack-dark.svg" alt="Jeet Chaudhary tech stack" width="100%" />
+</picture>
 </p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
+  <img src="profile/cards/stats-dark.svg" alt="Jeet Chaudhary GitHub stats" width="49%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
+  <img src="profile/cards/languages-dark.svg" alt="Jeet Chaudhary top languages" width="49%" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" />
+  <img src="profile/cards/streak-dark.svg" alt="Jeet Chaudhary contribution streak" width="100%" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" />
+  <img src="profile/cards/projects-heading-dark.svg" alt="Featured projects heading" width="100%" />
+</picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/RedTeamClub/JPGtoMalware">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
+  <img src="profile/cards/project-0-dark.svg" alt="JPGtoMalware project card" width="49%" />
+</picture>
+</a>
+<a href="https://github.com/RedTeamClub/Ravan">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
+  <img src="profile/cards/project-1-dark.svg" alt="Ravan project card" width="49%" />
+</picture>
+</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/RedTeamClub/Testsigma">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
+  <img src="profile/cards/project-2-dark.svg" alt="Testsigma project card" width="49%" />
+</picture>
+</a>
+<a href="https://github.com/RedTeamClub/WebGuard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
+  <img src="profile/cards/project-3-dark.svg" alt="WebGuard project card" width="49%" />
+</picture>
+</a>
+</p>
+
+<p align="center">
+<a href="https://instagram.com/mrjeetchaudhary">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg" />
+  <img src="profile/cards/link-0-dark.svg" alt="Instagram link button" width="23%" />
+</picture>
+</a>
+<a href="https://github.com/RedTeamClub">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
+  <img src="profile/cards/link-1-dark.svg" alt="GitHub link button" width="23%" />
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/jeet-chaudhary-136a61252/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
+  <img src="profile/cards/link-2-dark.svg" alt="LinkedIn link button" width="23%" />
+</picture>
+</a>
+<a href="mailto:jeetchaudhary9758@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
+  <img src="profile/cards/link-3-dark.svg" alt="Email link button" width="23%" />
+</picture>
+</a>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" />
+  <img src="profile/cards/footer-dark.svg" alt="git push origin main footer" width="100%" />
+</picture>
+</p>
+
