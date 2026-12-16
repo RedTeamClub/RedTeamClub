@@ -47,37 +47,22 @@
   </defs>
   <rect x="1" y="1" width="628" height="318" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
   <text x="32" y="40" font-size="14" font-weight="700" fill="#A98F8B">GITHUB STATS</text>
-  <text x="598" y="40" text-anchor="end" font-size="11" fill="#A98F8B">Sample data</text>
   <rect class="sq" style="animation-delay:0.15s" x="48" y="244" width="48" height="18" rx="4" fill="#5A0D12"/>
   <rect class="sq" style="animation-delay:0.23s" x="48" y="222" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.31s" x="48" y="200" width="48" height="18" rx="4" fill="#9A1218"/>
-  <rect class="sq" style="animation-delay:0.39s" x="48" y="178" width="48" height="18" rx="4" fill="#9A1218"/>
-  <rect class="sq" style="animation-delay:0.47s" x="48" y="156" width="48" height="18" rx="4" fill="#E1141A"/>
-  <rect class="sq" style="animation-delay:0.55s" x="48" y="134" width="48" height="18" rx="4" fill="#E1141A"/>
-  <rect class="sq" style="animation-delay:0.63s" x="48" y="112" width="48" height="18" rx="4" fill="#FF5A5E"/>
-  <text class="fs" style="animation-delay:0.76s" x="72" y="102" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">428</text>
+  <text class="fs" style="animation-delay:0.36s" x="72" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">7</text>
   <text x="72" y="292" text-anchor="middle" font-size="13" fill="#A98F8B">Commits</text>
   <rect class="sq" style="animation-delay:0.29s" x="152" y="244" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.37s" x="152" y="222" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.45s" x="152" y="200" width="48" height="18" rx="4" fill="#9A1218"/>
-  <rect class="sq" style="animation-delay:0.53s" x="152" y="178" width="48" height="18" rx="4" fill="#9A1218"/>
-  <text class="fs" style="animation-delay:0.66s" x="176" y="168" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">27</text>
+  <text class="fs" style="animation-delay:0.42s" x="176" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">1</text>
   <text x="176" y="292" text-anchor="middle" font-size="13" fill="#A98F8B">PRs</text>
   <rect class="sq" style="animation-delay:0.43s" x="256" y="244" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.51s" x="256" y="222" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.59s" x="256" y="200" width="48" height="18" rx="4" fill="#9A1218"/>
-  <text class="fs" style="animation-delay:0.72s" x="280" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">19</text>
+  <text class="fs" style="animation-delay:0.56s" x="280" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">0</text>
   <text x="280" y="292" text-anchor="middle" font-size="13" fill="#A98F8B">Issues</text>
   <rect class="sq" style="animation-delay:0.57s" x="360" y="244" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.65s" x="360" y="222" width="48" height="18" rx="4" fill="#5A0D12"/>
-  <rect class="sq" style="animation-delay:0.73s" x="360" y="200" width="48" height="18" rx="4" fill="#9A1218"/>
-  <rect class="sq" style="animation-delay:0.81s" x="360" y="178" width="48" height="18" rx="4" fill="#9A1218"/>
-  <rect class="sq" style="animation-delay:0.89s" x="360" y="156" width="48" height="18" rx="4" fill="#E1141A"/>
-  <text class="fs" style="animation-delay:1.02s" x="384" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">64</text>
+  <text class="fs" style="animation-delay:0.70s" x="384" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">0</text>
   <text x="384" y="292" text-anchor="middle" font-size="13" fill="#A98F8B">Stars</text>
   <rect class="sq" style="animation-delay:0.71s" x="464" y="244" width="48" height="18" rx="4" fill="#5A0D12"/>
   <rect class="sq" style="animation-delay:0.79s" x="464" y="222" width="48" height="18" rx="4" fill="#5A0D12"/>
   <rect class="sq" style="animation-delay:0.87s" x="464" y="200" width="48" height="18" rx="4" fill="#9A1218"/>
-  <text class="fs" style="animation-delay:1.00s" x="488" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">14</text>
+  <text class="fs" style="animation-delay:1.00s" x="488" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">11</text>
   <text x="488" y="292" text-anchor="middle" font-size="13" fill="#A98F8B">Repos</text>
 </svg>
