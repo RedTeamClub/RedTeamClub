@@ -52,18 +52,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/RedTeamClub/JPGtoMalware">
+<a href="https://github.com/RedTeamClub/PolyglotJPEG-Lab">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
-  <img src="profile/cards/project-0-dark.svg" alt="JPGtoMalware project card" width="49%" />
+  <img src="profile/cards/project-0-dark.svg" alt="PolyglotJPEG-Lab project card" width="49%" />
 </picture>
 </a>
-<a href="https://github.com/RedTeamClub/Ravan">
+<a href="https://github.com/RedTeamClub/Ravan-Recon">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img src="profile/cards/project-1-dark.svg" alt="Ravan project card" width="49%" />
+  <img src="profile/cards/project-1-dark.svg" alt="Ravan-Recon project card" width="49%" />
 </picture>
 </a>
 </p>

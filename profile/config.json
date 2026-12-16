@@ -13,7 +13,7 @@
   },
   "about": [
     {
-      "message": "Building RAVAN - automated recon & security tooling",
+      "message": "Building Ravan-Recon - automated security tooling suite",
       "date": "today",
       "head": true
     },
@@ -22,7 +22,7 @@
       "date": "this week"
     },
     {
-      "message": "Shipped JPGtoMalware & Testsigma security automation",
+      "message": "Shipped PolyglotJPEG-Lab & Testsigma security automation",
       "date": "last month"
     },
     {
@@ -50,17 +50,17 @@
   ],
   "projects": [
     {
-      "name": "JPGtoMalware",
-      "url": "https://github.com/RedTeamClub/JPGtoMalware",
-      "description": "Embeds executable payloads inside valid JPG images without visual distortion.",
+      "name": "PolyglotJPEG-Lab",
+      "url": "https://github.com/RedTeamClub/PolyglotJPEG-Lab",
+      "description": "Security research lab demonstrating JPEG polyglot payload embedding and detection analysis.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "tags": ["Payload", "Security", "Research"]
+      "tags": ["Polyglot", "Security", "Research"]
     },
     {
-      "name": "Ravan",
-      "url": "https://github.com/RedTeamClub/Ravan",
-      "description": "Automated security reconnaissance and offensive tool installer suite.",
+      "name": "Ravan-Recon",
+      "url": "https://github.com/RedTeamClub/Ravan-Recon",
+      "description": "Automated reconnaissance and security tooling bootstrapper for Kali and Ubuntu.",
       "language": "Shell",
       "languageColor": "#89e051",
       "tags": ["Recon", "Automation", "Pentest"]
@@ -68,7 +68,7 @@
     {
       "name": "Testsigma",
       "url": "https://github.com/RedTeamClub/Testsigma",
-      "description": "Specialized Testsigma fork optimized for automated security testing.",
+      "description": "Specialized Testsigma fork optimized for automated security testing and QA workflows.",
       "language": "Java",
       "languageColor": "#b07219",
       "tags": ["AppSec", "DAST", "Automation"]
@@ -76,7 +76,7 @@
     {
       "name": "WebGuard",
       "url": "https://github.com/RedTeamClub/WebGuard",
-      "description": "Portable web protection wrapper for hardening exposed web endpoints.",
+      "description": "Lightweight, portable security wrapper for hardening local web endpoints and dev environments.",
       "language": "Shell",
       "languageColor": "#89e051",
       "tags": ["WebSec", "Hardening", "Defense"]
