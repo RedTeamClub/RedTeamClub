@@ -13,16 +13,16 @@
   },
   "about": [
     {
-      "message": "Launched MCP-Shield (AI Agent Firewall) & Aegis-VAPT",
+      "message": "Shipped BinSight (Rust PE/ELF) & SubStorm (Go Recon)",
       "date": "today",
       "head": true
     },
     {
-      "message": "Built API-Breaker (BOLA/Race Fuzzer) & PromptStrike",
+      "message": "Launched MCP-Shield (AI Firewall) & Aegis-VAPT",
       "date": "this week"
     },
     {
-      "message": "Shipped AttackSurface-X, JWT-Audit & LeakRadar",
+      "message": "Built API-Breaker, PromptStrike & LeakRadar",
       "date": "last month"
     },
     {
@@ -50,6 +50,22 @@
   ],
   "projects": [
     {
+      "name": "BinSight",
+      "url": "https://github.com/RedTeamClub/BinSight",
+      "description": "Zero-dependency Rust PE/ELF binary security & exploit-mitigation analyzer (ASLR, NX, CFG, PIE, RELRO).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "tags": ["Rust", "RevEng", "Binary"]
+    },
+    {
+      "name": "SubStorm",
+      "url": "https://github.com/RedTeamClub/SubStorm",
+      "description": "High-concurrency Go goroutine subdomain bruteforcer, wildcard-DNS filter, and HTTP/TLS prober.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "tags": ["Golang", "Recon", "TLS"]
+    },
+    {
       "name": "MCP-Shield",
       "url": "https://github.com/RedTeamClub/MCP-Shield",
       "description": "AI Agent & MCP Server Security Scanner, Rug-Pull Lockfile Verifier, and Policy Firewall.",
@@ -64,22 +80,6 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "tags": ["VAPT", "CVSS-3.1", "Dashboard"]
-    },
-    {
-      "name": "API-Breaker",
-      "url": "https://github.com/RedTeamClub/API-Breaker",
-      "description": "OpenAPI fuzzer for BOLA/IDOR, Broken Auth, Mass Assignment, and Race Conditions.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["BOLA", "OpenAPI", "Fuzzer"]
-    },
-    {
-      "name": "PromptStrike",
-      "url": "https://github.com/RedTeamClub/PromptStrike",
-      "description": "OWASP LLM Top 10 Red-Teaming CLI for prompt injection, leakage, and AI security audits.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["AI-Sec", "Red-Team", "OWASP"]
     }
   ],
   "links": [
