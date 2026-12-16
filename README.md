@@ -52,35 +52,35 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/RedTeamClub/AttackSurface-X">
+<a href="https://github.com/RedTeamClub/PromptStrike">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
-  <img src="profile/cards/project-0-dark.svg" alt="AttackSurface-X project card" width="49%" />
+  <img src="profile/cards/project-0-dark.svg" alt="PromptStrike project card" width="49%" />
 </picture>
 </a>
-<a href="https://github.com/RedTeamClub/JWT-Audit">
+<a href="https://github.com/RedTeamClub/AttackSurface-X">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img src="profile/cards/project-1-dark.svg" alt="JWT-Audit project card" width="49%" />
+  <img src="profile/cards/project-1-dark.svg" alt="AttackSurface-X project card" width="49%" />
 </picture>
 </a>
 </p>
 
 <p align="center">
-<a href="https://github.com/RedTeamClub/Ravan-Recon">
+<a href="https://github.com/RedTeamClub/JWT-Audit">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img src="profile/cards/project-2-dark.svg" alt="Ravan-Recon project card" width="49%" />
+  <img src="profile/cards/project-2-dark.svg" alt="JWT-Audit project card" width="49%" />
 </picture>
 </a>
-<a href="https://github.com/RedTeamClub/PolyglotJPEG-Lab">
+<a href="https://github.com/RedTeamClub/LeakRadar">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img src="profile/cards/project-3-dark.svg" alt="PolyglotJPEG-Lab project card" width="49%" />
+  <img src="profile/cards/project-3-dark.svg" alt="LeakRadar project card" width="49%" />
 </picture>
 </a>
 </p>
