@@ -13,16 +13,16 @@
   },
   "about": [
     {
-      "message": "Shipped PromptStrike (AI/LLM Red Team) & LeakRadar",
+      "message": "Launched MCP-Shield (AI Agent Firewall) & Aegis-VAPT",
       "date": "today",
       "head": true
     },
     {
-      "message": "Built AttackSurface-X & JWT-Audit with CI pipelines",
+      "message": "Built API-Breaker (BOLA/Race Fuzzer) & PromptStrike",
       "date": "this week"
     },
     {
-      "message": "Upgraded Ravan-Recon & PolyglotJPEG-Lab research",
+      "message": "Shipped AttackSurface-X, JWT-Audit & LeakRadar",
       "date": "last month"
     },
     {
@@ -50,36 +50,36 @@
   ],
   "projects": [
     {
+      "name": "MCP-Shield",
+      "url": "https://github.com/RedTeamClub/MCP-Shield",
+      "description": "AI Agent & MCP Server Security Scanner, Rug-Pull Lockfile Verifier, and Policy Firewall.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["MCP-Sec", "AI-Agents", "SARIF"]
+    },
+    {
+      "name": "Aegis-VAPT",
+      "url": "https://github.com/RedTeamClub/Aegis-VAPT",
+      "description": "Autonomous VAPT Orchestrator with CVSS v3.1, SQLite Store, Web UI, and Executive Reports.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["VAPT", "CVSS-3.1", "Dashboard"]
+    },
+    {
+      "name": "API-Breaker",
+      "url": "https://github.com/RedTeamClub/API-Breaker",
+      "description": "OpenAPI fuzzer for BOLA/IDOR, Broken Auth, Mass Assignment, and Race Conditions.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["BOLA", "OpenAPI", "Fuzzer"]
+    },
+    {
       "name": "PromptStrike",
       "url": "https://github.com/RedTeamClub/PromptStrike",
       "description": "OWASP LLM Top 10 Red-Teaming CLI for prompt injection, leakage, and AI security audits.",
       "language": "Python",
       "languageColor": "#3572A5",
       "tags": ["AI-Sec", "Red-Team", "OWASP"]
-    },
-    {
-      "name": "AttackSurface-X",
-      "url": "https://github.com/RedTeamClub/AttackSurface-X",
-      "description": "High-speed async attack surface mapper: crt.sh recon, TCP banners, and HTTP header audit.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["Recon", "Async", "Pentest"]
-    },
-    {
-      "name": "JWT-Audit",
-      "url": "https://github.com/RedTeamClub/JWT-Audit",
-      "description": "Automated JWT & API auth auditor: alg=none, weak HMAC cracking, and live auth-matrix.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["AppSec", "API", "Pentest"]
-    },
-    {
-      "name": "LeakRadar",
-      "url": "https://github.com/RedTeamClub/LeakRadar",
-      "description": "Fast secrets & high-entropy leak scanner for repositories and CI/CD with SARIF output.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["DevSecOps", "SARIF", "Secrets"]
     }
   ],
   "links": [
