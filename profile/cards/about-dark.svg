@@ -58,9 +58,9 @@
   <text x="36" y="42" font-size="14" font-weight="700" fill="#A98F8B">$ git log --graph --oneline --decorate</text>
   <line class="branch-line" x1="52" y1="82" x2="52" y2="214" stroke="#E1141A" stroke-width="3" stroke-dasharray="132" stroke-dashoffset="0"/>
   <rect class="sq" style="animation-delay:0.20s" x="45" y="75" width="14" height="14" rx="3" fill="#FF5A5E"/>
-  <text class="fs" style="animation-delay:0.20s" x="82" y="87" font-size="15"><tspan fill="#E1141A" font-weight="700">055f413</tspan> <tspan fill="#FF5A5E" font-weight="700">(HEAD -&gt; main)</tspan><tspan fill="#FBF3EC">  Building Ravan-Recon - automated security tooling suite</tspan><tspan fill="#A98F8B">  (today)</tspan></text>
+  <text class="fs" style="animation-delay:0.20s" x="82" y="87" font-size="15"><tspan fill="#E1141A" font-weight="700">f108d28</tspan> <tspan fill="#FF5A5E" font-weight="700">(HEAD -&gt; main)</tspan><tspan fill="#FBF3EC">  Building AttackSurface-X &amp; JWT-Audit for Red Teaming</tspan><tspan fill="#A98F8B">  (today)</tspan></text>
   <rect class="sq" style="animation-delay:0.48s" x="45" y="119" width="14" height="14" rx="3" fill="#9A1218"/>
-  <text class="fs" style="animation-delay:0.48s" x="82" y="131" font-size="15"><tspan fill="#E1141A" font-weight="700">8522ce2</tspan><tspan fill="#FBF3EC">  Researching Rust systems programming &amp; binary analysis</tspan><tspan fill="#A98F8B">  (this week)</tspan></text>
+  <text class="fs" style="animation-delay:0.48s" x="82" y="131" font-size="15"><tspan fill="#E1141A" font-weight="700">44bd05d</tspan><tspan fill="#FBF3EC">  Upgraded Ravan-Recon automated recon bootstrapper</tspan><tspan fill="#A98F8B">  (this week)</tspan></text>
   <rect class="sq" style="animation-delay:0.76s" x="45" y="163" width="14" height="14" rx="3" fill="#9A1218"/>
   <text class="fs" style="animation-delay:0.76s" x="82" y="175" font-size="15"><tspan fill="#E1141A" font-weight="700">fb8d11d</tspan><tspan fill="#FBF3EC">  Shipped PolyglotJPEG-Lab &amp; Testsigma security automation</tspan><tspan fill="#A98F8B">  (last month)</tspan></text>
   <rect class="sq" style="animation-delay:1.04s" x="45" y="207" width="14" height="14" rx="3" fill="#9A1218"/>

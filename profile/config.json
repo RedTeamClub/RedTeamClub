@@ -13,12 +13,12 @@
   },
   "about": [
     {
-      "message": "Building Ravan-Recon - automated security tooling suite",
+      "message": "Building AttackSurface-X & JWT-Audit for Red Teaming",
       "date": "today",
       "head": true
     },
     {
-      "message": "Researching Rust systems programming & binary analysis",
+      "message": "Upgraded Ravan-Recon automated recon bootstrapper",
       "date": "this week"
     },
     {
@@ -50,12 +50,20 @@
   ],
   "projects": [
     {
-      "name": "PolyglotJPEG-Lab",
-      "url": "https://github.com/RedTeamClub/PolyglotJPEG-Lab",
-      "description": "Security research lab demonstrating JPEG polyglot payload embedding and detection analysis.",
+      "name": "AttackSurface-X",
+      "url": "https://github.com/RedTeamClub/AttackSurface-X",
+      "description": "High-speed async attack surface mapper: crt.sh recon, TCP banners, and HTTP header audit.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "tags": ["Polyglot", "Security", "Research"]
+      "tags": ["Red-Team", "Recon", "Async"]
+    },
+    {
+      "name": "JWT-Audit",
+      "url": "https://github.com/RedTeamClub/JWT-Audit",
+      "description": "Automated JWT & API auth auditor: alg=none, weak HMAC cracking, and live auth-matrix.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["AppSec", "Pentest", "API"]
     },
     {
       "name": "Ravan-Recon",
@@ -63,23 +71,15 @@
       "description": "Automated reconnaissance and security tooling bootstrapper for Kali and Ubuntu.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "tags": ["Recon", "Automation", "Pentest"]
+      "tags": ["Recon", "Automation", "Kali"]
     },
     {
-      "name": "Testsigma",
-      "url": "https://github.com/RedTeamClub/Testsigma",
-      "description": "Specialized Testsigma fork optimized for automated security testing and QA workflows.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "tags": ["AppSec", "DAST", "Automation"]
-    },
-    {
-      "name": "WebGuard",
-      "url": "https://github.com/RedTeamClub/WebGuard",
-      "description": "Lightweight, portable security wrapper for hardening local web endpoints and dev environments.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "tags": ["WebSec", "Hardening", "Defense"]
+      "name": "PolyglotJPEG-Lab",
+      "url": "https://github.com/RedTeamClub/PolyglotJPEG-Lab",
+      "description": "Security research lab demonstrating JPEG polyglot payload embedding and detection analysis.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Polyglot", "Research", "SecLab"]
     }
   ],
   "links": [
